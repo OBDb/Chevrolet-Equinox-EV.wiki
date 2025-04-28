@@ -1,6 +1,6 @@
 ## ECU map
 
 ```
-DA19: Drive Motor Control Module (DMCM1)
+DA19: DMCM1, Drive Motor Control Module
 DACB: BECM, high voltage battery module
 ```
